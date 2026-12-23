@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱豆直播网站_爱豆直播平台_明星直播互动指南</title>
+<meta name="description" content="爱豆直播网站是专注明星与偶像直播互动的平台，提供多路高清直播间、粉丝连麦、弹幕应援、直播回放与开播资讯，让粉丝随时陪伴爱豆。">
+<meta name="keywords" content="爱豆直播网站,爱豆直播平台,明星直播,偶像直播互动,粉丝应援">
+<meta name="author" content="爱豆直播网站">
+<link rel="canonical" href="https://www.aidoulive.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="爱豆直播网站_爱豆直播平台_明星直播互动指南">
+<meta property="og:description" content="爱豆直播网站聚焦明星直播、粉丝连麦、弹幕应援与直播回放，让每一次陪伴都清晰可见。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱豆直播网站",
+  "url": "https://www.aidoulive.example/",
+  "inLanguage": "zh-CN",
+  "description": "爱豆直播网站是专注明星与偶像直播互动的平台，提供多路高清直播间、粉丝连麦、弹幕应援与直播回放。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.aidoulive.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "爱豆直播网站",
+    "logo": "https://www.aidoulive.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-deep:#3a22c9;
+  --brand-soft:#ece7ff;
+  --accent:#ff5c8a;
+  --ink:#1c1d2b;
+  --ink-2:#4a4c63;
+  --ink-3:#7b7d94;
+  --line:#e3e1f2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(58,34,201,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.container{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:12px;padding:.5rem .7rem;color:var(--brand-deep);font-size:1rem;
+}
+.header-search{display:flex;align-items:center;gap:.4rem;margin-left:.6rem;}
+.header-search input{
+  width:11.5rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.header-search input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);outline:none;}
+.header-search button{
+  border:none;border-radius:999px;padding:.5rem .95rem;font-size:.88rem;
+  background:var(--brand);color:#fff;font-weight:600;transition:background .2s;
+}
+.header-search button:hover{background:var(--brand-deep);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 12% -10%, #efeaff 0%, rgba(239,234,255,0) 62%),
+    radial-gradient(900px 480px at 92% 10%, #ffe9f0 0%, rgba(255,233,240,0) 60%),
+    linear-gradient(180deg,#ffffff 0%, #f7f6fd 100%);
+  padding:3.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:0 4px 14px rgba(58,34,201,.08);
+}
+.badge .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.45;transform:scale(.75);}}
+h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.28;margin:1rem 0 .9rem;letter-spacing:-.5px;}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:34rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(91,61,245,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:30rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-deep);}
+.stat span{font-size:.8rem;color:var(--ink-3);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.floating-card{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:#fff;border-radius:16px;
+  padding:.7rem .9rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  border:1px solid var(--line);max-width:14rem;
+}
+.floating-card img{width:2.6rem;height:2.6rem;border-radius:50%;object-fit:cover;flex:0 0 auto;}
+.floating-card small{display:block;color:var(--ink-3);font-size:.72rem;}
+.floating-card strong{font-size:.86rem;}
+
+/* ---------- section base ---------- */
+section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.9rem;}
+.section-head .kicker{
+  font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--brand);
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.35;margin:.5rem 0 .7rem;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+h3{font-size:1.08rem;margin:0 0 .5rem;line-height:1.5;}
+
+/* ---------- filters ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.87rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;box-shadow:0 6px 16px rgba(91,61,245,.25);}
+.filter-hint{font-size:.82rem;color:var(--ink-3);margin-left:auto;}
+
+/* ---------- live grid ---------- */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d6d0fb;}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.live-tag{
+  position:absolute;top:.7rem;left:.7rem;display:inline-flex;align-items:center;gap:.35rem;
+  background:rgba(28,29,43,.78);color:#fff;font-size:.74rem;font-weight:600;
+  padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.live-tag .dot{width:.42rem;height:.42rem;border-radius:50%;background:#43e08a;}
+.live-tag.rec .dot{background:#ffb020;}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.card-meta{font-size:.78rem;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.5rem;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .75rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:#ffe9f0;border-color:#ffb3c9;color:#d3245c;font-weight:600;}
+.act.saved{background:var(--brand-soft);border-color:#c7bcff;color:var(--brand-deep);font-weight:600;}
+.act.share{margin-left:auto;}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* ---------- features ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature-icon{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;margin-bottom:.8rem;
+}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* ---------- article / split ---------- */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start;}
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem;}
+.prose h3{margin-top:1.3rem;}
+.prose h3:first-child{margin-top:0;}
+.prose p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem;}
+.prose ul{margin:0 0 1rem;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem;}
+.prose li{margin-bottom:.4rem;}
+.side-panel{display:grid;gap:1rem;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;}
+.panel h3{font-size:1rem;}
+.timeline{list-style:none;margin:.6rem 0 0;padding:0;}
+.timeline li{position:relative;padding-left:1.2rem;margin-bottom:.85rem;font-size:.9rem;color:var(--ink-2);}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:.5rem;height:.5rem;border-radius:50%;
+  background:var(--brand);
+}
+.timeline li b{color:var(--ink);font-size:.88rem;}
+.timeline li small{display:block;color:var(--ink-3);font-size:.78rem;}
+
+/* ---------- news ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#cfc6fb;transform:translateY(-3px);}
+.news-item time{font-size:.78rem;color:var(--brand);font-weight:600;}
+.news-item h3{font-size:.98rem;margin:.45rem 0 .5rem;}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* ---------- faq ---------- */
+.faq{max-width:52rem;margin-inline:auto;display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.96rem;font-weight:600;color:var(--ink);display:flex;gap:.8rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{margin-left:auto;color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;font-size:.92rem;color:var(--ink-2);}
+.faq-item.open .faq-a{display:block;}
+
+/* ---------- join / cta ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#8a6bff);
+  border-radius:26px;color:#fff;padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.6rem;align-items:center;box-shadow:0 20px 45px rgba(58,34,201,.25);
+}
+.cta-band h2{color:#fff;margin-top:0;}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.95rem;margin:0 0 1.2rem;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta-band .btn-primary:hover{background:#f2eeff;}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{border-color:#fff;}
+.cta-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;}
+.cta-fact{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.8rem .9rem;}
+.cta-fact b{display:block;font-size:1.15rem;}
+.cta-fact span{font-size:.78rem;color:rgba(255,255,255,.82);}
+
+/* ---------- footer ---------- */
+.site-footer{background:#171830;color:#c8c9e2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.96rem;margin-bottom:.7rem;}
+.site-footer a{color:#c8c9e2;font-size:.88rem;display:block;padding:.18rem 0;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.88rem;color:#9d9fbe;margin:.5rem 0 0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8e90b1;
+}
+
+/* ---------- toast & back-to-top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1c1d2b;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1rem;box-shadow:0 10px 24px rgba(91,61,245,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(.6rem);z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+#toTop:hover{background:var(--brand-deep);}
+
+/* ---------- media queries ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-visual{order:-1;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;
+    display:none;box-shadow:0 12px 24px rgba(28,29,43,.08);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;border-radius:8px;}
+  .header-search{order:3;margin:0;padding:0 .2rem .4rem;width:100%;}
+  .header-search input{flex:1;width:auto;}
+  .logo{margin-right:auto;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+  .stat b{font-size:1.05rem;}
+  section{padding:2.4rem 0;}
+  .grid-3,.grid-2,.news-grid,.feature-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .prose{padding:1.2rem 1.1rem;}
+  .floating-card{left:.4rem;bottom:.6rem;max-width:12rem;}
+  .filter-hint{width:100%;margin-left:0;}
+}
+@media (max-width:420px){
+  .cta-facts{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="爱豆直播网站首页">
+      <span class="logo-mark" aria-hidden="true">爱</span>
+      <span>爱豆直播网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#live">热门直播</a>
+      <a href="#features">平台特色</a>
+      <a href="#guide">观播指南</a>
+      <a href="#news">直播资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">入驻开播</a>
+      <div class="header-search">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索直播间</label>
+        <input id="siteSearch" type="search" placeholder="搜索爱豆 / 主题" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>今晚 20:00 起 12 场明星直播同步开启</span>
+        <h1>爱豆直播网站，<em>把每一次陪伴</em>都变成清晰可见的现场</h1>
+        <p class="lead">爱豆直播网站聚合音乐、舞台、综艺与日常陪伴类直播间，提供高清多码率观看、粉丝连麦、弹幕应援与完整回放。无论是舞台首秀还是深夜闲聊，粉丝都能在同一入口快速找到开播信息，稳定参与互动。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#live">进入直播间列表</a>
+          <a class="btn btn-ghost" href="#guide">查看观播指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1800+</b><span>在架直播间</span></div>
+          <div class="stat"><b>2600万</b><span>累计观看人次</span></div>
+          <div class="stat"><b>98.6%</b><span>直播流畅度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=960&q=70" alt="爱豆直播网站舞台直播现场，歌手在灯光下与粉丝互动" loading="eager" width="960" height="720">
+        <div class="floating-card">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=160&q=70" alt="爱豆直播间主持人头像" loading="lazy" width="160" height="160">
+          <div>
+            <strong>舞台连麦专场</strong>
+            <small>正在直播 · 3.2 万人围观</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE -->
+  <section id="live">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Live Now</span>
+        <h2>热门爱豆直播间，按主题快速筛选</h2>
+        <p>从舞台演出、音乐现场到日常陪伴，爱豆直播网站把不同形态的明星直播集中呈现。选择你关心的标签，页面会实时过滤出对应直播间，点击卡片可查看简介与互动入口。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="直播间标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="舞台">舞台演出</button>
+        <button class="chip" data-tag="音乐">音乐现场</button>
+        <button class="chip" data-tag="综艺">综艺互动</button>
+        <button class="chip" data-tag="日常">日常陪伴</button>
+        <button class="chip" data-tag="新人">新人开播</button>
+        <span class="filter-hint" id="filterHint">共 6 个直播间</span>
+      </div>
+
+      <div class="grid grid-3" id="liveGrid">
+        <article class="card" data-tag="舞台" data-name="星野舞台连麦专场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=720&q=70" alt="星野舞台连麦专场直播画面，歌手在舞台上演唱" loading="lazy" width="720" height="450">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>直播中</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>舞台演出</span><span>·</span><span>2.4 万人在看</span></div>
+            <h3>星野舞台连麦专场</h3>
+            <p>三小时不间断舞台轮播，粉丝可申请连麦点歌，主持团实时串场，适合喜欢舞台氛围的观众。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="1286">♥ <span>1286</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share" data-name="星野舞台连麦专场">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音乐" data-name="晚风音乐会客厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=720&q=70" alt="晚风音乐会客厅直播，歌手弹吉他演唱" loading="lazy" width="720" height="450">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>直播中</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>音乐现场</span><span>·</span><span>1.7 万人在看</span></div>
+            <h3>晚风音乐会客厅</h3>
+            <p>不插电的小型音乐会，主打原创与翻唱，演唱间隙会读出粉丝留言，弹幕点歌通道全程开放。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="942">♥ <span>942</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share" data-name="晚风音乐会客厅">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综艺" data-name="饭桌游戏局">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541614101331-1a5a3a194e92?auto=format&fit=crop&w=720&q=70" alt="饭桌游戏局综艺直播，嘉宾围坐玩游戏" loading="lazy" width="720" height="450">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>直播中</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>综艺互动</span><span>·</span><span>1.1 万人在看</span></div>
+            <h3>饭桌游戏局</h3>
+            <p>嘉宾围坐玩你画我猜与真心话接龙，弹幕投票直接决定下一轮题目，节奏轻快欢乐。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="765">♥ <span>765</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share" data-name="饭桌游戏局">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-name="深夜闲聊小房间">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=720&q=70" alt="深夜闲聊小房间直播，主播在室内与粉丝聊天" loading="lazy" width="720" height="450">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>直播中</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>日常陪伴</span><span>·</span><span>8600 人在看</span></div>
+            <h3>深夜闲聊小房间</h3>
+            <p>低音量陪伴型直播，聊练习室日常、粉丝来信与明日行程，适合睡前放松收听。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="538">♥ <span>538</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share" data-name="深夜闲聊小房间">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="新人" data-name="新人练习生首播">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=720&q=70" alt="新人练习生首播现场，练习生在镜前准备" loading="lazy" width="720" height="450">
+            <span class="live-tag rec"><span class="dot" aria-hidden="true"></span>即将开播</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>新人开播</span><span>·</span><span>预热中</span></div>
+            <h3>新人练习生首播</h3>
+            <p>五位练习生首次面对镜头自我介绍并展示舞蹈片段，支持提前预约，开播即刻提醒。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="412">♥ <span>412</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share" data-name="新人练习生首播">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音乐" data-name="练歌房翻唱挑战">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598653222000-6b7b7a552625?auto=format&fit=crop&w=720&q=70" alt="练歌房翻唱挑战直播，歌手在话筒前演唱" loading="lazy" width="720" height="450">
+            <span class="live-tag"><span class="dot" aria-hidden="true"></span>直播中</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>音乐现场</span><span>·</span><span>1.3 万人在看</span></div>
+            <h3>练歌房翻唱挑战</h3>
+            <p>每周固定翻唱挑战，弹幕票选曲目，演唱后由现场评审团给出简评，回放同步上线。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="1032">♥ <span>1032</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act share" data-name="练歌房翻唱挑战">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Us</span>
+        <h2>爱豆直播网站的四项核心体验</h2>
+        <p>平台把技术细节藏进体验里：自适应码率保证弱网不断流，弹幕应援不遮挡画面，回放与预约串起直播之外的完整时间线。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">◉</div>
+          <h3>高清多码率</h3>
+          <p>根据网络状况自动切换 720P 至 1080P，舞台细节与脸部表情都保持清晰，弱网环境下优先保证声音连贯。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">✦</div>
+          <h3>弹幕与应援</h3>
+          <p>弹幕分层渲染、可一键屏蔽关键词，应援特效按用户设置控制强度，不遮挡主体画面，也不干扰他人观看。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">⏱</div>
+          <h3>开播预约提醒</h3>
+          <p>关注直播间后可预约开播提醒，开播前三分钟推送通知，再晚也能通过进度条跳回关键片段。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon" aria-hidden="true">↺</div>
+          <h3>完整回放归档</h3>
+          <p>直播结束自动生成分段回放，支持按时间轴检索与弹幕回看，错过的互动也能在校验有效的存档期内补上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>从入场到留言：一份实用的爱豆直播观播指南</h2>
+        <p>对刚接触爱豆直播网站的新观众来说，了解直播间结构与互动规则能显著提升观看体验。下面把常见流程拆成可执行的步骤，并说明几个容易被忽略的细节。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>一、先看开播时间表，再决定蹲守哪一场</h3>
+          <p>爱豆直播网站的首页右侧会呈现当日时间表，按舞台、音乐、综艺与日常四类归档。若只想参与某一类内容，可先在标签栏选定主题，再浏览时间表，能避免在无关直播间之间来回切换。时间表上的“预热中”标记表示主播已进入待开播状态，此时预约往往能拿到开播提醒。</p>
+          <h3>二、直播间里的三类互动怎么用</h3>
+          <p>第一类是弹幕，适合节奏较快的舞台与游戏直播，表达即时反应；第二类是连麦，需要提前在排队入口登记，主播同意后进入语音席；第三类是应援留言，文字会进入当场的应援墙，适合在生日、出道纪念等节点集中表达祝福。三类互动都在同一个互动面板内切换，跨设备登录后状态保持一致。</p>
+          <h3>三、画质与声音的取舍</h3>
+          <p>舞台类直播对人声与伴奏的分离度要求较高，建议在设置中把“原声优先”打开；日常陪伴类直播则以文字与低音量对话为主，可以选择省流模式减少流量消耗。使用手机横屏观看时，画质自适应会略微滞后两到三秒，手动锁定分辨率反而更稳定。</p>
+          <h3>四、回放与二次传播</h3>
+          <p>直播结束后，回放通常在两小时内完成切片与弹幕合入。切片点会标记舞台高潮、游戏转折与嘉宾高能时刻，粉丝可以直接跳到感兴趣的位置。若你希望把某个片段分享给朋友，可使用直播间内的分享入口，系统会生成带时间的链接，对方打开后从该时间点开始播放。</p>
+          <h3>五、文明观播的基本约定</h3>
+          <ul>
+            <li>不在直播间刷屏重复内容，避免影响他人阅读弹幕。</li>
+            <li>连麦前确认麦克风权限，避免环境噪音干扰现场。</li>
+            <li>不传播未经确认的行程与私人信息，尊重主播的边界。</li>
+            <li>遇到异常内容可通过举报入口反馈，平台会在核实后处理。</li>
+          </ul>
+          <p>掌握以上几点之后，爱豆直播网站的使用门槛其实很低：找到时间，进入房间，选好画质，剩下的就是安心参与每一次线下般的线上现场。</p>
+        </div>
+        <aside class="side-panel">
+          <div class="panel">
+            <h3>今日直播时间表</h3>
+            <ul class="timeline">
+              <li><b>19:30 新人练习生首播</b><small>新人开播 · 预热阶段</small></li>
+              <li><b>20:00 星野舞台连麦专场</b><small>舞台演出 · 三小时连播</small></li>
+              <li><b>21:00 晚风音乐会客厅</b><small>音乐现场 · 不插电</small></li>
+              <li><b>22:00 饭桌游戏局</b><small>综艺互动 · 弹幕投票</small></li>
+              <li><b>23:00 深夜闲聊小房间</b><small>日常陪伴 · 低音量</small></li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>观播小提示</h3>
+            <p style="font-size:.9rem;color:var(--ink-2);margin:0;">横屏观看舞台类直播可获得更完整的构图；参与连麦前请提前测试耳机，避免回声；预约提醒默认提前三分钟推送到站内消息中心。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>爱豆直播资讯与平台动态</h2>
+        <p>这里汇总近期平台功能更新、节目排期与社区活动，帮助粉丝提前安排时间，也方便内容创作者了解开播环境的最新变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-02">2026-12-02</time>
+          <h3>冬季舞台季启动，连麦席位扩容至 12 路</h3>
+          <p>冬季舞台季自本周开启，爱豆直播网站将舞台类直播间的连麦席位从 8 路扩容至 12 路，粉丝排队等待时间平均缩短四成。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>弹幕分层渲染升级，关键词屏蔽更精准</h3>
+          <p>新版本调整了弹幕渲染顺序，高优先级应援内容与普通弹幕分区显示，同时支持词组级屏蔽，减少误屏蔽与漏屏蔽。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>回放切片功能上线，高能片段一键定位</h3>
+          <p>回放页面新增高能片段标记，系统会结合弹幕密度与互动峰值自动生成时间点，观众可直接跳转到对应位置。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>新人扶持计划：首播房间获得首页推荐位</h3>
+          <p>面向首次开播的练习生与新人主播，平台开放首播当日首页推荐位申请，审核通过后将在推荐流中获得稳定曝光。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <h3>移动端播放器优化，弱网续播更连贯</h3>
+          <p>移动端播放器重构了缓冲策略，弱网环境下优先保证音频连续，恢复网络后自动追平画面进度，减少中断等待。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-01">2026-11-01</time>
+          <h3>社区公约修订：明确连麦与留言边界</h3>
+          <p>社区公约完成年度修订，补充了连麦行为规范与应援留言边界，违规内容将在核实后限制展示并通知发布者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-inline:auto;">
+        <span class="kicker">FAQ</span>
+        <h2>关于爱豆直播网站的常见问题</h2>
+        <p>以下问题来自站内反馈中最集中的一部分，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">爱豆直播网站需要注册才能观看吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">无需注册即可观看公开直播间。注册账号后可以收藏直播间、设置开播提醒、参与连麦排队，并保留跨设备的观看记录与收藏列表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播画质不清晰或卡顿怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">播放器默认使用自适应码率。若持续卡顿，可手动锁定较低分辨率并开启“原声优先”，或在弱网环境下选择省流模式。切换设备后建议清除本地缓存再重新进入直播间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何申请与爱豆连麦？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">在直播间右侧互动面板选择“连麦排队”，填写简短申请说明后加入序列。主播同意后系统会发起语音邀请，请在安静环境中接受邀请以避免回声干扰。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">回放会保留多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规直播回放自生成之日起保留 90 天，带版权或限时活动的直播以页面标注的期限为准。需要长期收藏的片段可使用分享入口生成带时间的链接自行保存。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作为新人主播如何申请入驻开播？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">点击页面底部的“申请入驻”即可打开申请入口，填写主播信息与首播计划。审核一般在两个工作日内完成，通过后可在后台设置首播时间与推荐位申请。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>加入爱豆直播网站，开启你的第一场直播</h2>
+          <p>无论是练习生的首次亮相、乐队的周末小型现场，还是日常闲聊房间，爱豆直播网站都提供稳定的推流工具、清晰的互动面板与可查询的数据面板。开播前可预约首页推荐位，开播后自动生成回放与高能切片。</p>
+          <div class="hero-cta" style="margin-bottom:0;">
+            <button class="btn btn-primary" id="applyBtn">申请入驻开播</button>
+            <a class="btn btn-ghost" href="#live">先看看别人的直播间</a>
+          </div>
+        </div>
+        <div class="cta-facts">
+          <div class="cta-fact"><b>4 类</b><span>直播品类覆盖</span></div>
+          <div class="cta-fact"><b>5 分钟</b><span>平均审核时长</span></div>
+          <div class="cta-fact"><b>2 小时内</b><span>回放上线时间</span></div>
+          <div class="cta-fact"><b>12 路</b><span>连麦席位上限</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>爱豆直播网站</h3>
+        <p>专注明星与偶像直播互动的中文平台，提供高清观看、弹幕应援、连麦排队与回放归档，让粉丝的每一次陪伴都有迹可循。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#live">热门直播</a>
+        <a href="#features">平台特色</a>
+        <a href="#guide">观播指南</a>
+        <a href="#news">直播资讯</a>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#join">入驻开播</a>
+        <a href="#guide">互动规则</a>
+        <a href="#features">回放说明</a>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <a href="#news">平台动态</a>
+        <a href="#live">今日排期</a>
+        <a href="#guide">直播日历</a>
+        <a href="#join">新人扶持</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱豆直播网站 · 本站内容为品牌展示与使用说明</span>
+      <span>关键词：爱豆直播网站 爱豆直播平台 明星直播互动</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索前端过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#liveGrid .card'));
+  var hint = document.getElementById('filterHint');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var nameOk = !kw || card.dataset.name.toLowerCase().indexOf(kw) > -1 || card.dataset.tag.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + visible + ' 个直播间';
+    var emptyNote = document.getElementById('emptyNote');
+    if(visible === 0){
+      if(!emptyNote){
+        emptyNote = document.createElement('div');
+        emptyNote.id = 'emptyNote';
+        emptyNote.className = 'empty-note';
+        document.getElementById('liveGrid').appendChild(emptyNote);
+      }
+      emptyNote.textContent = '没有找到匹配的直播间，试试“舞台”“音乐”或其它关键词。';
+      emptyNote.style.display = '';
+    } else if(emptyNote){
+      emptyNote.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    var kw = (searchInput.value || '').trim();
+    applyFilter();
+    if(kw){
+      showToast('已为你筛选包含“' + kw + '”的直播间');
+      document.getElementById('live').scrollIntoView({behavior:'smooth'});
+    } else {
+      showToast('请输入想搜索的爱豆或直播主题');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞切换 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为主播出力点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该直播间，开播时将提醒你' : '已取消收藏');
+    });
+  });
+
+  /* 分享提示 + 复制链接 */
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.dataset.name || '直播间';
+      var url = location.origin + location.pathname + '#live';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('《' + name + '》链接已复制，快去分享给朋友');
+        }).catch(function(){
+          showToast('已复制分享提示：' + name);
+        });
+      } else {
+        showToast('分享链接：' + url);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 申请入驻弹窗 */
+  var applyBtn = document.getElementById('applyBtn');
+  if(applyBtn){
+    applyBtn.addEventListener('click', function(){
+      showToast('入驻申请入口已开启，请填写主播信息与首播计划');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
